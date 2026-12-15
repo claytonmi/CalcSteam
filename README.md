@@ -32,6 +32,7 @@ A Calculadora Steam é um projeto de código aberto e incentivamos contribuiçõ
 ### 📜 Aviso Legal
 A Calculadora Steam é uma ferramenta não oficial e não está associada de forma alguma ao Steam ou à Valve Corporation.
 
+
 ### ✉️ Contato
 Se você tiver alguma dúvida, sugestão ou problema relacionado à Calculadora Steam, não hesite em entrar em contato conosco através do email clayton-mi@live.com
 
